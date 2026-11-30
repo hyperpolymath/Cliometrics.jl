@@ -25,10 +25,10 @@ gnu-grep = "latest"
 
 
 [tasks.build]
-run = 'julia --project=. -e 'using Pkg; Pkg.instantiate()''
+run = "julia --project=. -e 'using Pkg; Pkg.instantiate()'"
 
 [tasks.test]
-run = 'julia --project=. -e 'using Pkg; Pkg.test()''
+run = "julia --project=. -e 'using Pkg; Pkg.test()'"
 
 [tasks.lint]
 run = 'bun install --frozen-lockfile && bunx --no-install --bun prettier --check .'

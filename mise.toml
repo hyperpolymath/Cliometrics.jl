@@ -1,4 +1,5 @@
 [tools]
+just = "latest"
 # Language runtimes
 julia = "latest"
 zig = "latest"
@@ -22,7 +23,6 @@ gnu-grep = "latest"
 
 [env]
 # Common environment variables
-
 
 [tasks.build]
 run = "julia --project=. -e 'using Pkg; Pkg.instantiate()'"
